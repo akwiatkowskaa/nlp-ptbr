@@ -53,4 +53,6 @@ Pełne tabele i wykresy: `data/processed/`.
 - Compre o pequeno livro. Kup małą książkę.
 - Não se levantem. Nie wstawajcie.
 
-78 zdań: `data/processed/svo_sentences.txt`.
+78 losowych zdań: `data/processed/svo_sentences.txt`.
+
+Własne zdanie z terminala, z folderu `nlp-ptbr`: `python3 src/choose_svo.py`. Własny wybór składowych zdania.
