@@ -1,0 +1,184 @@
+Generator SVO, portugalski brazylijski
+Rzeczowniki: 100
+Czasowniki: 100 (przechodnie 50, nieprzechodnie 30, zwrotne 20)
+Przymiotniki: 100
+Podmiot i dopełnienie: fraza rzeczownikowa albo zaimek osobowy.
+Fraza: rzeczownik, opcjonalnie przymiotnik przed nim i rodzajnik albo zaimek.
+Czasy oznajmujące i złożone, tryb przypuszczający, rozkazujący, pytanie, przeczenie, strona czynna i bierna.
+
+Fraza rzeczownikowa i zaimki
+----------------------------
+[rodzajnik określony + przymiotnik]
+Ela compra o pequeno livro.
+[dwie frazy bez przymiotnika]
+O amigo chama a menina.
+[sam rzeczownik]
+Aluno chega.
+[przymiotnik bez rodzajnika]
+Pequeno menino chora.
+[rodzajnik nieokreślony]
+Nós usamos um novo carro.
+[zaimek dzierżawczy]
+Meu pequeno filho chega.
+[zaimek dzierżawczy nosso]
+Nossa família descansa.
+[zaimek wskazujący este]
+Esta nova escola existe.
+[zaimek wskazujący esse]
+Esse grupo corre.
+[zaimek wskazujący aquele]
+Aquele grupo volta.
+[zaimek outro]
+Outro aluno entra.
+[zaimek algum]
+Alguma pergunta aparece.
+[liczba mnoga]
+Uns novos alunos chegam.
+[liczba mnoga + rodzajnik określony]
+As grandes cidades existem.
+[zaimek jako dopełnienie]
+Ela me chama.
+[zaimek você jako dopełnienie]
+Ela chama você.
+[zaimek dopełnienia w 3. os.]
+Ela o compra.
+[zaimek nas jako dopełnienie]
+O professor nos ajuda.
+
+Typ czasownika
+--------------
+[nieprzechodni]
+O menino chega.
+[nieprzechodni, pretérito perfeito]
+O menino chegou.
+[nieprzechodni, przeczenie]
+A menina não chora.
+[zwrotny]
+Eu me levanto.
+[zwrotny, pretérito perfeito]
+Eu me levantei.
+[zwrotny, tryb przypuszczający]
+Nós nos sentaríamos.
+[zwrotny, czas złożony]
+Eles tinham se levantado.
+[zwrotny, przeczenie]
+Vocês não se sentam.
+[przechodni]
+Ela compra o pequeno livro.
+
+Czasy oznajmujące i tryb przypuszczający
+----------------------------------------
+[presente]
+Ela compra o livro.
+[pretérito imperfeito]
+Nós comprávamos um carro.
+[pretérito perfeito]
+Ela comprou o livro.
+[mais-que-perfeito]
+Ele comprara o quadro.
+[futuro do presente]
+Eu comprarei o livro.
+[pretérito perfeito composto]
+Ela tem comprado o quadro.
+[mais-que-perfeito composto]
+Nós tínhamos vendido o carro.
+[futuro composto]
+Eu terei encontrado o amigo.
+[futuro do pretérito]
+Você explicaria o problema?
+[futuro do pretérito composto]
+Você teria explicado o problema?
+[futuro do pretérito, 3. os. lm]
+Eles teriam guardado o mapa.
+
+Pytanie i przeczenie
+--------------------
+[przeczenie]
+Nós não usamos um novo carro.
+[pytanie]
+Você visita o museu?
+[przeczenie i pytanie]
+Ela não compra o livro?
+[przeczenie + zaimek]
+Eles não as visitam.
+[przeczenie + czas złożony]
+Ela não me tem chamado.
+
+Strona bierna
+-------------
+[presente]
+A casa é comprada pelo amigo.
+[pretérito imperfeito]
+A casa era comprada pelo amigo.
+[pretérito perfeito]
+Os livros foram comprados pelo grupo.
+[mais-que-perfeito]
+A casa fora comprada pelo amigo.
+[futuro do presente]
+A casa será comprada pelo amigo.
+[futuro do pretérito]
+A nova casa seria visitada pela professora.
+[pretérito perfeito composto]
+A casa tem sido comprada pelo amigo.
+[mais-que-perfeito composto]
+A casa tinha sido comprada pelo amigo.
+[futuro composto]
+A casa terá sido comprada pelo amigo.
+[futuro do pretérito composto]
+A casa teria sido comprada pelo amigo.
+[zaimek jako pacjent]
+Eu sou chamada por ele.
+[1. os. lm]
+Nós somos chamados pelo professor.
+
+Tryb rozkazujący
+----------------
+[twierdzący, dopełnienie]
+Compre o pequeno livro.
+[przeczący]
+Não compre o livro.
+[zaimek, ênclise]
+Chame-o.
+[zaimek, przeczenie]
+Não o chame.
+[liczba mnoga + zaimek]
+Chamem-no.
+[nieprzechodni]
+Chegue.
+[nieprzechodni, liczba mnoga, przeczenie]
+Não cheguem.
+[zwrotny]
+Levante-se.
+[zwrotny, przeczenie, liczba mnoga]
+Não se levantem.
+[strona bierna]
+Seja comprada a casa pelo amigo.
+[strona bierna, przeczenie]
+Não sejam comprados os livros pelo grupo.
+
+Przykłady losowe
+----------------
+[losowe 1]
+Não seja pintada aquela familiar família pelas casas.
+[losowe 2]
+Não as comece.
+[losowe 3]
+Esses professores não olharam a música.
+[losowe 4]
+Ele esconderia nossos médicos.
+[losowe 5]
+Não sejam enviadas as crianças pela familiar fruta.
+[losowe 6]
+Não corram.
+[losowe 7]
+As histórias teriam sido mostradas pelas montanhas.
+[losowe 8]
+Não andem.
+[losowe 9]
+Esse próximo homem não me receberá.
+[losowe 10]
+Meu privado mapa almoçará.
+[losowe 11]
+Campos serão escondidos pela comida.
+[losowe 12]
+Aquelas viagens descansariam.
