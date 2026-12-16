@@ -2,10 +2,8 @@ import re
 import os
 
 katalog_projektu = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-input_path = os.path.join(katalog_projektu, "data", "raw", "wiki_raw.txt")
-output_path = os.path.join(katalog_projektu, "data", "processed", "wiki_clean.txt")
-
-WORD_LIMIT = 100000
+input_path = os.path.join(katalog_projektu, "data", "raw", "raw_text.txt")
+output_path = os.path.join(katalog_projektu, "data", "processed", "clean_text.txt")
 
 print("Starting corpus cleaning...")
 
@@ -23,9 +21,6 @@ ALFABET = set("abcdefghijklmnopqrstuvwxyzáàâãéêíóôõúç")
 words = re.findall(r'[^\W\d_]+', text)
 words = [w for w in words if all(c in ALFABET for c in w)]
 
-
-if len(words) > WORD_LIMIT:
-    words = words[:WORD_LIMIT]
 
 os.makedirs(os.path.dirname(output_path), exist_ok=True)
 

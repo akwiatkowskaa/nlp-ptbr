@@ -1,44 +1,44 @@
 # NLP PT-BR Analysis
 
-Portugalski brazylijski, teksty z Wikipedii. Korpus: **100 000** słów, **12 983** różnych wyrazów.
+Portugalski brazylijski, teksty z Wikipedii i powieść *Dom Casmurro* (Machado de Assis). Korpus: **169 868** słów, **19 092** różnych wyrazów.
 
 ## Litery
 
-Najczęstsze: `a` 12,61%, `e` 11,08%, `o` 10,45%, `s` 7,70%, `i` 7,38%.
+Najczęstsze: `a` 12,80%, `e` 11,53%, `o` 10,34%, `s` 7,79%, `i` 6,96%.
 
 ## Prawo Zipfa
 
-Nachylenie prostej log-log: **-1,030** (wzorzec -1). Prawo jest spełnione w przybliżeniu.
+Nachylenie prostej log-log: **-1,066** (wzorzec -1). Prawo jest spełnione w przybliżeniu.
 
 | ranga | wyraz | udział |
 | ----: | ----- | -----: |
-|     1 | de    |  6,14% |
-|     2 | a     |  3,66% |
-|     3 | e     |  3,53% |
-|     4 | o     |  3,09% |
-|     5 | do    |  2,67% |
-|     6 | em    |  1,89% |
-|     7 | da    |  1,78% |
-|     8 | que   |  1,29% |
+|     1 | de    |  4,87% |
+|     2 | a     |  3,67% |
+|     3 | e     |  3,44% |
+|     4 | o     |  2,87% |
+|     5 | que   |  2,36% |
+|     6 | do    |  1,95% |
+|     7 | da    |  1,45% |
+|     8 | em    |  1,40% |
 
 ## 90% tekstu
 
-Wystarczy znać **4 655** wyrazów (35,9% słownika). Lista zaczyna się od `de`, `a`, `e`, `o`, `do`.
+Wystarczy znać **6 029** wyrazów (31,6% słownika). Lista zaczyna się od `de`, `a`, `e`, `o`, `que`.
 
 ## Rdzeń języka
 
-100 wyrazów z największą liczbą sąsiadów. Graf: 12 982 węzłów, 56 954 krawędzi.
+100 wyrazów z największą liczbą sąsiadów. Graf: 19 092 węzłów, 97 304 krawędzi.
 
 | miejsce | wyraz | sąsiedzi |
 | ------: | ----- | -------: |
-|       1 | de    |     1993 |
-|       2 | e     |     1644 |
-|       3 | a     |     1241 |
-|       4 | o     |      870 |
-|       5 | em    |      613 |
-|       6 | que   |      579 |
-|       7 | do    |      553 |
-|       8 | da    |      549 |
+|       1 | de    |     2679 |
+|       2 | e     |     2547 |
+|       3 | a     |     1949 |
+|       4 | o     |     1315 |
+|       5 | que   |     1184 |
+|       6 | em    |      768 |
+|       7 | do    |      767 |
+|       8 | da    |      750 |
 
 Pełne tabele i wykresy: `data/processed/`.
 

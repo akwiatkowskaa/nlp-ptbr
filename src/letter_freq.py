@@ -2,7 +2,7 @@ import os
 from collections import Counter
 
 katalog_projektu = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-input_path = os.path.join(katalog_projektu, "data", "processed", "wiki_clean.txt")
+input_path = os.path.join(katalog_projektu, "data", "processed", "clean_text.txt")
 output_path = os.path.join(katalog_projektu, "data", "processed", "letter_freq.txt")
 
 ALFABET = "aáàâãbcçdeéêfghiíjklmnoóôõpqrstuúvwxyz"
