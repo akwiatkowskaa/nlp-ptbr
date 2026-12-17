@@ -1,0 +1,152 @@
+Siec Kohonena 5x10: 1000 rzeczownikow, 100 czasownikow
+Puste neurony: 22
+
+Neuron 0,0  (25)  czasowniki: prestar, pedir, obter
+  apoio, atenção, serviço, informação, ajuda, atendimento, explicação, depoimento, orientação, desculpa, justiça, assistência, homenagem, suporte, garantia, esclarecimento, ensino, socorro, queixa, auxílio, mínimo, favor, pressa, perdão, honra
+
+Neuron 0,1  (4)  czasowniki: perder, pedir, prestar
+  noção, paciência, privilégio, carinho
+
+Neuron 0,2  (19)  czasowniki: conquistar, perder, tirar
+  chance, oportunidade, confiança, autonomia, credibilidade, felicidade, tranquilidade, amizade, fama, proveito, leitor, mérito, sangue, torcida, férias, moral, estabilidade, dignidade, independência
+
+Neuron 0,3  (39)  czasowniki: disputar, conquistar, ocupar
+  direito, condição, espaço, voto, vaga, cargo, ponto, lugar, título, poder, governo, posição, mandato, controle, prefeitura, liderança, posto, presidência, amor, cadeira, colocação, medalha, mercado, maioria, comando, preferência, reeleição, destaque, indicação, bolsa, direção, troféu, pasta, secretaria, simpatia, ponta, guarda, ouro, quarto
+
+Neuron 0,4  (12)  czasowniki: disputar, vencer, conquistar
+  eleição, prêmio, final, campeonato, competição, copa, brasileiro, turno, categoria, pleito, tapa, divisão
+
+Neuron 0,5  (40)  czasowniki: vencer, disputar, começar
+  ano, tempo, dia, jogo, certeza, momento, partida, processo, time, prova, jeito, concurso, mês, desafio, futebol, esperança, período, fase, disputa, bom, minuto, etapa, edição, seleção, licitação, adversário, luta, clássico, corrida, guerra, temporada, carnaval, confronto, goleiro, concorrência, rodada, resto, inimigo, comigo, duelo
+
+Neuron 0,6  (0)  czasowniki: comprar, vender, pegar
+  
+
+Neuron 0,7  (78)  czasowniki: comprar, vender, pegar
+  dinheiro, bola, carro, produto, água, foto, cartão, passagem, passe, veículo, arma, convite, filme, material, terra, droga, energia, roupa, peça, equipamento, rede, bem, ônibus, fogo, remédio, terreno, máquina, carteira, caixa, imóvel, comida, presente, tecnologia, celular, aparelho, computador, medicamento, cópia, lixo, facilidade, companhia, placa, alimento, ingresso, reserva, rebote, pacote, chave, propriedade, camisa, pedra, ferramenta, moto, diploma, objeto, alimentação, banco, quantia, apartamento, disco, caminhão, cd, patrimônio, pão, sobra, vídeo, ficha, quilo, vista, item, peixe, cabelo, bicicleta, hectare, alma, rádio, avião, tv
+
+Neuron 0,8  (2)  czasowniki: comprar, tomar, vender
+  corpo, carona
+
+Neuron 0,9  (32)  czasowniki: tomar, exigir, tirar
+  conta, decisão, conhecimento, cuidado, responsabilidade, posse, medida, atitude, coragem, providência, consciência, banho, iniciativa, rumo, postura, pé, tiro, satisfação, ar, gosto, café, lição, frente, dimensão, fôlego, dose, vacina, troco, domínio, sol, impulso, bronca
+
+Neuron 1,0  (45)  czasowniki: obter, conseguir, garantir
+  resultado, acesso, emprego, recurso, vitória, vantagem, resposta, sucesso, contato, benefício, retorno, liberdade, registro, dado, crédito, verba, votação, autorização, classificação, aprovação, paz, cobertura, licença, desconto, equilíbrio, empréstimo, proteção, incentivo, reconhecimento, financiamento, escanteio, assinatura, conforto, respaldo, adesão, liberação, conquista, êxito, aval, colaboração, concessão, graça, patrocínio, qualificação, aposentadoria
+
+Neuron 1,1  (0)  czasowniki: obter, reduzir, aumentar
+  
+
+Neuron 1,2  (0)  czasowniki: conquistar, perder, cumprir
+  
+
+Neuron 1,3  (0)  czasowniki: cumprir, disputar, conquistar
+  
+
+Neuron 1,4  (0)  czasowniki: disputar, cumprir, vencer
+  
+
+Neuron 1,5  (0)  czasowniki: realizar, iniciar, começar
+  
+
+Neuron 1,6  (0)  czasowniki: realizar, iniciar, promover
+  
+
+Neuron 1,7  (0)  czasowniki: comprar, vender, pegar
+  
+
+Neuron 1,8  (0)  czasowniki: tomar, comprar, vender
+  
+
+Neuron 1,9  (0)  czasowniki: tomar, mudar, criar
+  
+
+Neuron 2,0  (17)  czasowniki: aumentar, obter, melhorar
+  qualidade, segurança, crescimento, desempenho, renda, lucro, receita, ganho, visibilidade, saldo, rendimento, memória, riqueza, arrecadação, eficiência, fruto, massa
+
+Neuron 2,1  (48)  czasowniki: reduzir, aumentar, pagar
+  número, valor, salário, capacidade, preço, possibilidade, uso, taxa, imposto, custo, índice, dívida, nível, produção, expectativa, quantidade, limite, multa, ritmo, previsão, volume, média, despesa, gasto, oferta, contribuição, parcela, juro, indenização, grau, velocidade, idade, tamanho, margem, real, faculdade, consumo, déficit, folha, repasse, total, aluguel, propina, sensibilidade, percentual, projeção, tarifa, emissão
+
+Neuron 2,2  (0)  czasowniki: cumprir, reduzir, pagar
+  
+
+Neuron 2,3  (44)  czasowniki: cumprir, atender, seguir
+  parte, papel, compromisso, plano, hora, objetivo, palavra, prazo, lei, contrato, função, acordo, obrigação, pena, intenção, missão, meta, ordem, promessa, regra, horário, prisão, suspensão, tarefa, carga, exigência, metade, emenda, destino, rotina, critério, agenda, dever, validade, personalidade, determinação, convênio, recomendação, legislação, norma, vocação, tabela, jornada, estágio
+
+Neuron 2,4  (3)  czasowniki: cumprir, marcar, realizar
+  passo, data, trajetória
+
+Neuron 2,5  (56)  czasowniki: realizar, iniciar, promover
+  início, campanha, curso, programa, experiência, show, festa, atividade, aula, visita, jogada, exame, reunião, evento, carreira, apresentação, viagem, movimento, encontro, avaliação, debate, lançamento, conversa, semana, palestra, audiência, cirurgia, programação, consulta, cruzamento, manifestação, treinamento, espetáculo, entrega, cobrança, sessão, cena, toque, salto, promoção, greve, estreia, julgamento, movimentação, ato, caminhada, lance, sequência, treino, passeio, desfile, oficina, época, novela, ciclo, brincadeira
+
+Neuron 2,6  (56)  czasowniki: realizar, iniciar, permitir
+  trabalho, projeto, obra, ação, defesa, tratamento, série, sonho, pesquisa, parceria, reforma, compra, estudo, inscrição, teste, doação, operação, melhoria, administração, transporte, esforço, venda, discussão, avanço, investigação, análise, levantamento, gestão, troca, propaganda, procedimento, busca, limpeza, exercício, exposição, negociação, planejamento, recuperação, acompanhamento, cadastro, ajuste, intervenção, diálogo, prática, leitura, milagre, diagnóstico, distribuição, fiscalização, comparação, refeição, coleta, abraço, divulgação, interpretação, transmissão
+
+Neuron 2,7  (46)  czasowniki: permitir, anunciar, defender
+  participação, presença, investimento, solução, continuidade, fim, volta, entrada, candidatura, atuação, pagamento, saída, formação, construção, desenvolvimento, escolha, criação, abertura, demissão, reajuste, manutenção, realização, instalação, contratação, entendimento, envolvimento, cumprimento, reflexão, conclusão, chute, agilidade, definição, aplicação, transferência, transparência, existência, inclusão, afastamento, substituição, união, cassação, geração, integração, retirada, roubo, correção
+
+Neuron 2,8  (7)  czasowniki: mudar, defender, construir
+  política, saúde, educação, relacionamento, prioridade, convicção, democracia
+
+Neuron 2,9  (65)  czasowniki: mudar, criar, usar
+  vida, relação, idéia, forma, opção, assunto, cara, sentido, estrutura, ideia, imagem, sistema, exemplo, local, visão, realidade, motivo, fato, alternativa, modelo, origem, característica, perfil, referência, ambiente, tendência, caráter, meio, cultura, cor, estratégia, futuro, comportamento, maneira, hábito, foco, padrão, estilo, causa, cenário, tradição, aspecto, identidade, tom, técnica, endereço, instrumento, sexo, conceito, fonte, conteúdo, vínculo, mecanismo, fator, expressão, figura, habilidade, arte, histórico, esquema, profissão, método, defeito, motivação, criatividade
+
+Neuron 3,0  (3)  czasowniki: sofrer, causar, registrar
+  variação, boletim, expansão
+
+Neuron 3,1  (0)  czasowniki: reduzir, aumentar, pagar
+  
+
+Neuron 3,2  (0)  czasowniki: sentir, aumentar, cumprir
+  
+
+Neuron 3,3  (0)  czasowniki: cumprir, seguir, ler
+  
+
+Neuron 3,4  (0)  czasowniki: ler, ouvir, seguir
+  
+
+Neuron 3,5  (0)  czasowniki: realizar, iniciar, marcar
+  
+
+Neuron 3,6  (0)  czasowniki: realizar, abrir, iniciar
+  
+
+Neuron 3,7  (0)  czasowniki: permitir, defender, realizar
+  
+
+Neuron 3,8  (0)  czasowniki: reunir, ouvir, ajudar
+  
+
+Neuron 3,9  (0)  czasowniki: atender, mudar, conhecer
+  
+
+Neuron 4,0  (75)  czasowniki: sofrer, causar, provocar
+  problema, gol, dificuldade, falta, situação, tipo, mudança, aumento, queda, efeito, risco, prejuízo, dor, morte, crise, acidente, impacto, perigo, pressão, crítica, redução, doença, ataque, pênalti, empate, alta, alteração, oposição, perda, dano, surpresa, corte, lesão, erro, reação, reclamação, ameaça, influência, susto, resistência, derrota, fila, crime, falha, transtorno, ferimento, assalto, golpe, briga, violência, parada, conflito, protesto, evolução, chuva, acusação, virada, preconceito, estrago, punição, atraso, consequência, onda, modificação, conseqüência, desgaste, transformação, restrição, aborto, choque, agressão, caos, morto, tentativa, condenação
+
+Neuron 4,1  (9)  czasowniki: causar, sofrer, provocar
+  dúvida, impressão, preocupação, certo, polêmica, barulho, confusão, sentimento, repercussão
+
+Neuron 4,2  (35)  czasowniki: sentir, causar, provocar
+  medo, diferença, necessidade, vontade, peso, vergonha, alegria, orgulho, culpa, disposição, sensação, prazer, saudade, competência, espécie, clima, potencial, duração, sintoma, significado, fé, desejo, fome, atração, melhora, emoção, pretensão, irregularidade, reflexo, dedo, cheiro, pele, paixão, espírito, dono
+
+Neuron 4,3  (0)  czasowniki: ler, sentir, ouvir
+  
+
+Neuron 4,4  (50)  czasowniki: ler, ouvir, lançar
+  história, matéria, notícia, documento, livro, sinal, linha, opinião, discurso, entrevista, nota, comentário, quadro, pergunta, sorte, detalhe, carta, novidade, declaração, mensagem, jornal, versão, reportagem, lista, dica, luz, sugestão, texto, página, balanço, relatório, parecer, vez, site, artigo, frase, pensamento, trecho, edital, prestação, recado, alerta, documentação, coluna, termo, anúncio, besteira, representação, justificativa, revista
+
+Neuron 4,5  (0)  czasowniki: ler, abrir, fechar
+  
+
+Neuron 4,6  (48)  czasowniki: abrir, construir, fechar
+  mão, placar, casa, caminho, porta, área, marca, unidade, negócio, escola, olho, base, cabeça, noite, coração, loja, sede, aliança, marcador, campo, pista, estrada, rua, sala, metro, hospital, quilômetro, centro, perspectiva, faixa, boca, capital, prédio, orçamento, turma, canal, residência, fábrica, buraco, agência, indústria, via, estádio, braço, perna, sorriso, empreendimento, bloco
+
+Neuron 4,7  (3)  czasowniki: reunir, ouvir, ajudar
+  mundo, sociedade, conjunto
+
+Neuron 4,8  (98)  czasowniki: reunir, ouvir, ajudar
+  coisa, pessoa, nome, filho, questão, gente, força, proposta, candidato, respeito, equipe, empresa, amigo, jogador, presidente, homem, razão, pai, grupo, mulher, verdade, país, filha, prefeito, deputado, partido, música, polícia, médico, funcionário, lado, profissional, governador, mãe, vereador, voz, tema, representante, reforço, eleitor, clube, secretário, professor, jovem, político, irmão, autoridade, policial, animal, atacante, ministro, personagem, conselho, imprensa, atleta, advogado, empresário, técnico, companheiro, argumento, servidor, banda, líder, talento, instituição, colega, elogio, parceiro, jornalista, elemento, comissão, organização, menino, pessoal, órgão, som, bebê, bandeira, parente, entidade, milhar, senador, beleza, língua, marido, monte, casal, diretor, adeus, elenco, centena, agente, menina, familiar, membro, senhor, artista, piada
+
+Neuron 4,9  (41)  czasowniki: atender, ajudar, ouvir
+  interesse, caso, cidade, criança, população, família, pedido, estado, demanda, ligação, denúncia, aluno, povo, público, município, cliente, comunidade, vítima, região, paciente, telefone, economia, setor, ocorrência, morador, reivindicação, apelo, cidadão, máximo, estudante, trabalhador, usuário, habitante, turista, produtor, visitante, solicitação, consumidor, bairro, telefonema, princípio

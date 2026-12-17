@@ -56,3 +56,29 @@ Pełne tabele i wykresy: `data/processed/`.
 78 losowych zdań: `data/processed/svo_sentences.txt`.
 
 Własne zdanie z terminala, z folderu `nlp-ptbr`: `python3 src/choose_svo.py`. Własny wybór składowych zdania.
+
+## Sieć Kohonena - grupy znaczeniowe
+
+**Dane.** Osobny, większy korpus: Leipzig, wiadomości pt-BR 2011, 1 mln zdań (169 tys. słów z części 1 to za mało). spaCy wyszukał pary czasownik + dopełnienie (VO), np. *tomar decisão* (podjąć decyzję). Wybrano 100 najczęstszych czasowników i 1000 rzeczowników. Pominięto *haver* (być, istnieć) i *participar* (uczestniczyć) - błędy parsera, np. w *há dois anos* (dwa lata temu) *anos* to nie dopełnienie.
+
+**Metoda.** Każdy rzeczownik to wektor 100 liczb: ile razy wystąpił z każdym czasownikiem. Liczby są logarytmowane i ważone TF-IDF, czyli czasownik pasujący do prawie każdego rzeczownika (*ter* - mieć, *fazer* - robić, *dar* - dawać) dostaje niską wagę, bo nic nie mówi o znaczeniu. Bez tego dwie grupy z *ter* i *fazer* wchłaniały 60% słów. Sieć Kohonena ma 50 neuronów na siatce 5×10; podobne rzeczowniki trafiają do tego samego neuronu, podobne grupy leżą obok siebie.
+
+**Wynik.** 28 grup, 22 neurony puste (granice między grupami).
+
+| czasownik grupy | rzeczowniki |
+| --------------- | ----------- |
+| sofrer (doznać) | problema (problem), dor (ból), morte (śmierć), acidente (wypadek), crise (kryzys) |
+| comprar (kupić) | produto (produkt), carro (samochód), roupa (ubranie), ônibus (autobus), passagem (bilet) |
+| tomar (wziąć)   | decisão (decyzja), medida (środek), banho (kąpiel), café (kawa), lição (lekcja) |
+| sentir (czuć)   | vontade (ochota), alegria (radość), saudade (tęsknota), culpa (wina), orgulho (duma) |
+| pagar (płacić)  | preço (cena), taxa (opłata), imposto (podatek), custo (koszt), dívida (dług) |
+| ler (czytać)    | história (historia), livro (książka), notícia (wiadomość), jornal (gazeta), carta (list) |
+| disputar (walczyć o) | eleição (wybory), prêmio (nagroda), campeonato (mistrzostwa), competição (zawody), copa (puchar) |
+
+Sieć, znając tylko czasowniki, tworzy logicznie uzasadnione, jednorodne pola znaczeniowe.
+
+Błędy też mają sens: *gol* (bramka) trafił do nieszczęść, bo *sofrer gol* to „stracić bramkę”.
+
+Wszystkie grupy: `data/processed/kohonen_clusters.txt`, mapa: `data/processed/kohonen.png`.
+
+Korpus: [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download), `por-br_newscrawl_2011_1M`, rozpakować do `data/raw/leipzig/`
